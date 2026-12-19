@@ -28,8 +28,8 @@ export interface SendNotificationPayload {
 }
 
 function resolvePushContent(type: string, titleKey: string, bodyKey: string, variables: any = {}): { title: string; body: string } {
-  let title = 'Koket Bakery ERP';
-  let body = 'You have a new update in Koket ERP.';
+  let title = 'Yam Bakery ERP';
+  let body = 'You have a new update in Yam ERP.';
 
   switch (type) {
     case 'LOW_STOCK':
@@ -90,7 +90,7 @@ function resolvePushContent(type: string, titleKey: string, bodyKey: string, var
       body = `Your loan request of ${variables.amount || 0} ETB has been rejected.`;
       break;
     case 'NOTIFICATION_TEST':
-      title = '🔔 Koket Notification Test';
+      title = '🔔 Yam Notification Test';
       body = `Web push notifications are working properly on your phone!`;
       break;
     default:

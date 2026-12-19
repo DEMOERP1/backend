@@ -141,8 +141,8 @@ app.options('*', cors());
 app.use(compression());
 app.use(express.json());
 
-app.get('/', (_req, res) => res.json({ ok: true, service: 'Koket Bakery ERP Backend API' }));
-app.get('/api', (_req, res) => res.json({ ok: true, service: 'Koket Bakery ERP Backend API' }));
+app.get('/', (_req, res) => res.json({ ok: true, service: 'Yam Bakery ERP Backend API' }));
+app.get('/api', (_req, res) => res.json({ ok: true, service: 'Yam Bakery ERP Backend API' }));
 app.get('/api/health', (_req, res) => res.json({ ok: true, time: new Date().toISOString() }));
 
 app.use('/api-docs', swaggerUi.serve, swaggerUi.setup(swaggerSpec));

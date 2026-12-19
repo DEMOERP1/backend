@@ -30,7 +30,7 @@ async function main() {
           : {
               company: {
                 create: {
-                  name: 'Koket Bakery Group',
+                  name: 'Yam Bakery Group',
                   phone: '0912345678',
                   address: 'Addis Ababa',
                 },
